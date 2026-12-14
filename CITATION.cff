@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the archived release and the article."
+title: "Data and scripts: fluorinated neem phytochemicals vs DENV4 NS3 protease-helicase (PDB 2VBC)"
+authors:
+  - family-names: "Hossain Ayon"
+    given-names: "Mohammad Motahar"
+    orcid: "https://orcid.org/0009-0004-3115-7104"
+  - family-names: "Siddiqee"
+    given-names: "Mahbubul Hasan"
+    orcid: "https://orcid.org/0000-0001-7462-6477"
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/maayon2000-maker/DENV4-NS3-2VBC-neem-docking"
