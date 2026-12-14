@@ -1,0 +1,54 @@
+title                   = Protein-Ligand 100 ns Production MD
+
+; Run parameters
+integrator              = md        ; Leap-frog integrator
+nsteps                  = 50000000  ; 2 * 50,000,000 = 100,000 ps (100 ns)
+dt                      = 0.002     ; 2 fs
+
+; Output control
+nstxout                 = 0         ; Suppress .trr coordinates
+nstvout                 = 0         ; Suppress .trr velocities
+nstfout                 = 0         ; Suppress .trr forces
+nstenergy               = 5000      ; Save energies every 10.0 ps
+nstlog                  = 5000      ; Update log file every 10.0 ps
+nstxout-compressed      = 5000      ; Save .xtc trajectory every 10.0 ps (10,000 frames total)
+compressed-x-grps       = System    ; Save the whole system
+
+; Bond parameters
+continuation            = yes       ; Restarting after NPT 
+constraint_algorithm    = lincs     ; Holonomic constraints 
+constraints             = h-bonds   ; Bonds involving H are constrained
+lincs_iter              = 1
+lincs_order             = 4
+
+; Nonbonded settings 
+cutoff-scheme           = Verlet
+ns_type                 = grid
+nstlist                 = 10
+rcoulomb                = 1.0       ; Change to 1.2 if using CHARMM force field
+rvdw                    = 1.0       ; Change to 1.2 if using CHARMM force field
+DispCorr                = EnerPres  ; Use 'no' if using CHARMM force field
+
+; Electrostatics
+coulombtype             = PME
+pme_order               = 4
+fourierspacing          = 0.16
+
+; Temperature coupling
+tcoupl                  = V-rescale
+tc-grps                 = Protein_LIG Water_and_ions ; Must match your index.ndx group names
+tau_t                   = 0.1     0.1
+ref_t                   = 300     300
+
+; Pressure coupling
+pcoupl                  = Parrinello-Rahman
+pcoupltype              = isotropic
+tau_p                   = 2.0
+ref_p                   = 1.0
+compressibility         = 4.5e-5
+
+; Periodic boundary conditions
+pbc                     = xyz
+
+; Velocity generation
+gen_vel                 = no
