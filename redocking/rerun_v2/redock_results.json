@@ -1,0 +1,118 @@
+{
+ "2VBC_whole": [
+  {
+   "seed": 1,
+   "top_score": -7.734,
+   "top_rmsd": 29.75289470884397,
+   "best_rmsd": 13.062876488283433,
+   "best_mode": 8,
+   "best_score": -7.354,
+   "n": 27
+  },
+  {
+   "seed": 2,
+   "top_score": -8.224,
+   "top_rmsd": 23.479359855460757,
+   "best_rmsd": 13.142996681798932,
+   "best_mode": 4,
+   "best_score": -7.653,
+   "n": 27
+  },
+  {
+   "seed": 3,
+   "top_score": -8.247,
+   "top_rmsd": 23.397389491137684,
+   "best_rmsd": 13.115119482377471,
+   "best_mode": 6,
+   "best_score": -7.601,
+   "n": 27
+  }
+ ],
+ "2VBC_site": [
+  {
+   "seed": 1,
+   "top_score": -8.335,
+   "top_rmsd": 9.24370164550496,
+   "best_rmsd": 6.23342820189245,
+   "best_mode": 4,
+   "best_score": -7.892,
+   "n": 27
+  },
+  {
+   "seed": 2,
+   "top_score": -8.322,
+   "top_rmsd": 9.215997647006516,
+   "best_rmsd": 5.911368795552942,
+   "best_mode": 4,
+   "best_score": -7.737,
+   "n": 27
+  },
+  {
+   "seed": 3,
+   "top_score": -8.279,
+   "top_rmsd": 8.595515012687333,
+   "best_rmsd": 6.313652869421596,
+   "best_mode": 3,
+   "best_score": -7.996,
+   "n": 27
+  }
+ ],
+ "2JLS_whole": [
+  {
+   "seed": 1,
+   "top_score": -7.922,
+   "top_rmsd": 25.526468515089427,
+   "best_rmsd": 25.526468515089427,
+   "best_mode": 1,
+   "best_score": -7.922,
+   "n": 27
+  },
+  {
+   "seed": 2,
+   "top_score": -7.973,
+   "top_rmsd": 25.481697436773306,
+   "best_rmsd": 25.084814125356875,
+   "best_mode": 2,
+   "best_score": -7.843,
+   "n": 27
+  },
+  {
+   "seed": 3,
+   "top_score": -7.774,
+   "top_rmsd": 27.759264162651213,
+   "best_rmsd": 25.053245176061562,
+   "best_mode": 3,
+   "best_score": -7.612,
+   "n": 27
+  }
+ ],
+ "2JLS_site": [
+  {
+   "seed": 1,
+   "top_score": -9.223,
+   "top_rmsd": 4.081674012061809,
+   "best_rmsd": 2.0098171927188178,
+   "best_mode": 5,
+   "best_score": -8.686,
+   "n": 27
+  },
+  {
+   "seed": 2,
+   "top_score": -9.232,
+   "top_rmsd": 4.057213904475171,
+   "best_rmsd": 1.8565219572571119,
+   "best_mode": 8,
+   "best_score": -7.959,
+   "n": 27
+  },
+  {
+   "seed": 3,
+   "top_score": -9.236,
+   "top_rmsd": 4.075171616472576,
+   "best_rmsd": 0.9913398154163031,
+   "best_mode": 8,
+   "best_score": -8.105,
+   "n": 27
+  }
+ ]
+}
